@@ -25,7 +25,8 @@ This webpage shows a sneak peek into the project I have developed and deployed, 
 
 - HTML
 - CSS
-- git/githu
+-JAVASCRIPT
+- git/github
 
 ### Key Features <a name="key-features"></a>
 - **A responsive page with a minimum width of 375px**
@@ -39,7 +40,7 @@ To get a local copy up and running, follow these steps.
 
 In order to run this project you need:
 
-- A text editor like Visual Studio Code
+- A text editor such as; Visual Studio Code
 - Web browser such as chrome
 
 ### Setup
@@ -47,8 +48,8 @@ In order to run this project you need:
 Clone this repository to your desired folder:
 
 ```sh
-  cd Angebu-Portfolio
-  git clone https://github.com/ngalamac/Ngala-Portfolio.git
+  cd germaine-portfolio
+  git clone https://github.com/TayahGermaine/germaine-portfolio.git
 ```
 
 ### Install
@@ -56,7 +57,7 @@ Clone this repository to your desired folder:
 Install this project with:
 
 ```sh
-  cd Angebu-Portfolio
+  cd germaine-portfolio
   npm install
 ```
 
@@ -81,13 +82,13 @@ You can deploy this project using:
   netlify
   vercel
 ```
-You can click on this link to [view site](https://Angebu.github.io/Angebu-Portfolio/) and examine its features.
+You can click on this link to [view site](#) and examine its features.
 ## 👥 Authors <a name="authors"></a>
 
-👤 **Angebu**
+👤 **Germaine**
 
-- GitHub: [njangjason](https://github.com/angebu/Angebu-Portfolio.git)
-- LinkedIn: [Nfor Angebu](#)
+- GitHub: [TayahGermaine](https://github.com/TayahGermaine/germaine-portfolio.git)
+- LinkedIn: [Tayah Germaine](#)
 
 ## 🔭 Future Features <a name="future-features"></a>
 
@@ -103,7 +104,7 @@ Contributions, issues, and feature requests are welcome!
 If you like this project you can go ahead give a star to the repository.
 
 
-## 🙏 Acknowledgments <a name="acknowledgements"></a>
+## 🙏 Acknowledgments <a name="Germaine"></a>
 
 I give thanks to Microverse community for investing in me. I am looking forth to building more projects
 
